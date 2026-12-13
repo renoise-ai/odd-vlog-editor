@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+.env
+.env.local
+# Locally compiled macOS Vision helper
+/scripts/bin/
+# Local footage analysis and renders
+_odd/
+out/

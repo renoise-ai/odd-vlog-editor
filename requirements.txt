@@ -1,0 +1,14 @@
+# Editing, layout, font inspection and music analysis
+numpy
+opencv-python
+Pillow
+fonttools
+librosa
+
+# Python detection backend. macOS defaults to Vision with swiftc.
+mediapipe ; sys_platform == "linux"
+rembg[cpu] ; sys_platform == "linux"
+onnxruntime ; sys_platform == "linux"
+
+# Run setup_vision.sh for the separate PyTorch, Ultralytics, CLIP
+# and Transformers environment used by perceive.py.

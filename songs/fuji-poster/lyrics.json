@@ -1,0 +1,48 @@
+{
+ "lyrics": [
+  [
+   0.0,
+   2.28,
+   "拦路雨偏似雪花"
+  ],
+  [
+   2.64,
+   4.88,
+   "饮泣的你冻吗"
+  ],
+  [
+   4.88,
+   10.14,
+   "这风褛我给你磨到有襟花"
+  ],
+  [
+   10.14,
+   12.6,
+   "连调了职也不怕"
+  ],
+  [
+   13.02,
+   16.36,
+   "怎么始终牵挂 苦心……"
+  ]
+ ],
+ "effects": {
+  "1.1": {
+   "lyrics_en": [
+    "If snow falls here,",
+    "beneath the mountain,",
+    "would we still walk",
+    "the same quiet road?",
+    "What we once held",
+    "stays here with me."
+   ]
+  }
+ },
+ "lyrics_display": [
+  "攔路雨偏似雪花",
+  "飲泣的你凍嗎",
+  "這風褸我給你磨到有襟花",
+  "連調了職也不怕",
+  "怎麼始終牽掛 苦心……"
+ ]
+}
